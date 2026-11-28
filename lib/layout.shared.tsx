@@ -1,30 +1,49 @@
 import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
-import { appName, gitConfig } from './shared';
+import Image from 'next/image';
+import { gitConfig } from './shared';
+
+export const githubUrl = `https://github.com/${gitConfig.user}/${gitConfig.repo}`;
 
 export function baseOptions(): BaseLayoutProps {
   return {
     nav: {
       title: (
-        <span className="flex items-center gap-2 font-bold tracking-tight">
-          <span className="size-2.5 rounded-full bg-emerald-500" />
-          {appName}
-        </span>
+        <Image
+          src="/logoblanco.png"
+          alt="Senda"
+          width={420}
+          height={110}
+          priority
+          className="h-7 w-auto brightness-0 dark:brightness-100"
+        />
       ),
     },
     links: [
       {
-        text: 'Documentación',
+        text: 'Inicio',
         url: '/docs',
+        active: 'url',
       },
       {
-        text: 'Empresas',
-        url: '/docs/empresas',
+        text: 'Qué es Senda',
+        url: '/docs/que-es-senda',
       },
       {
-        text: 'Open Source',
-        url: '/docs/open-source',
+        text: 'Arquitectura',
+        url: '/docs/arquitectura',
+      },
+      {
+        text: 'Cómo funciona',
+        url: '/docs/como-funciona',
+      },
+      {
+        text: 'Seguridad',
+        url: '/docs/seguridad',
+      },
+      {
+        text: 'Visión',
+        url: '/docs/vision',
       },
     ],
-    githubUrl: `https://github.com/${gitConfig.user}/${gitConfig.repo}`,
   };
 }
