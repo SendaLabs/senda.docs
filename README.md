@@ -1,4 +1,5 @@
 # senda.docs
+esta pagina es puramente de documentacion asi como marca de senda 
 
 This is a Next.js application generated with
 [Create Fumadocs](https://github.com/fuma-nama/fumadocs).
