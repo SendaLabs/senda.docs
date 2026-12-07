@@ -9,12 +9,12 @@ export function baseOptions(): BaseLayoutProps {
     nav: {
       title: (
         <Image
-          src="/logoblanco.png"
+          src="/senda-logo-horizontal-verde.png"
           alt="Senda"
-          width={420}
-          height={110}
+          width={3650}
+          height={800}
           priority
-          className="h-7 w-auto brightness-0 dark:brightness-100"
+          className="h-8 w-auto"
         />
       ),
     },
